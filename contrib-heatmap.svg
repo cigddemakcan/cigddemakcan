@@ -2915,7 +2915,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#245b8a"
     opacity="0"
 >
     <animate
@@ -3010,7 +3010,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -3067,7 +3067,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -3181,7 +3181,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#245b8a"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -3200,7 +3200,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -3276,7 +3276,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -3466,7 +3466,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#245b8a"
     opacity="0"
 >
     <animate
@@ -3599,7 +3599,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#245b8a"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -3789,7 +3789,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -3922,7 +3922,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -4545,139 +4545,6 @@
 
 <rect
     x="583"
-    y="167"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.84s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="583"
-    y="183"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.85s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="583"
-    y="199"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.86s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="583"
-    y="215"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.87s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="583"
-    y="231"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.87s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="599"
-    y="135"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.85s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="599"
-    y="151"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="0.86s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="599"
     y="167"
     width="12"
     height="12"
@@ -4690,13 +4557,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.87s"
+        begin="0.84s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="599"
+    x="583"
     y="183"
     width="12"
     height="12"
@@ -4709,13 +4576,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.87s"
+        begin="0.85s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="599"
+    x="583"
     y="199"
     width="12"
     height="12"
@@ -4728,13 +4595,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.88s"
+        begin="0.86s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="599"
+    x="583"
     y="215"
     width="12"
     height="12"
@@ -4747,13 +4614,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.89s"
+        begin="0.87s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="599"
+    x="583"
     y="231"
     width="12"
     height="12"
@@ -4766,13 +4633,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.90s"
+        begin="0.87s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="615"
+    x="599"
     y="135"
     width="12"
     height="12"
@@ -4785,13 +4652,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.88s"
+        begin="0.85s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="615"
+    x="599"
     y="151"
     width="12"
     height="12"
@@ -4804,13 +4671,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.88s"
+        begin="0.86s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="615"
+    x="599"
     y="167"
     width="12"
     height="12"
@@ -4823,13 +4690,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.89s"
+        begin="0.87s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="615"
+    x="599"
     y="183"
     width="12"
     height="12"
@@ -4842,13 +4709,13 @@
         from="0"
         to="1"
         dur="0.35s"
-        begin="0.90s"
+        begin="0.87s"
         fill="freeze"
     />
 </rect>
 
 <rect
-    x="615"
+    x="599"
     y="199"
     width="12"
     height="12"
@@ -4861,6 +4728,139 @@
         from="0"
         to="1"
         dur="0.35s"
+        begin="0.88s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="599"
+    y="215"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.89s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="599"
+    y="231"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.90s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="615"
+    y="135"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.88s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="615"
+    y="151"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.88s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="615"
+    y="167"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.89s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="615"
+    y="183"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
+        begin="0.90s"
+        fill="freeze"
+    />
+</rect>
+
+<rect
+    x="615"
+    y="199"
+    width="12"
+    height="12"
+    rx="3"
+    fill="#161b22"
+    opacity="0"
+>
+    <animate
+        attributeName="opacity"
+        from="0"
+        to="1"
+        dur="0.35s"
         begin="0.91s"
         fill="freeze"
     />
@@ -4929,7 +4929,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#245b8a"
     opacity="0"
 >
     <animate
@@ -5062,7 +5062,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#245b8a"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -5195,7 +5195,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -5328,7 +5328,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -5746,7 +5746,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -5879,7 +5879,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -6221,7 +6221,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -6354,7 +6354,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -6601,7 +6601,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#161b22"
+    fill="#1e3a5f"
     opacity="0"
 >
     <animate
@@ -6734,7 +6734,7 @@
     width="12"
     height="12"
     rx="3"
-    fill="#1e3a5f"
+    fill="#161b22"
     opacity="0"
 >
     <animate
@@ -7047,120 +7047,6 @@
         to="1"
         dur="0.35s"
         begin="1.30s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="151"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.31s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="167"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.32s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="183"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.32s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="199"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.33s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="215"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.34s"
-        fill="freeze"
-    />
-</rect>
-
-<rect
-    x="887"
-    y="231"
-    width="12"
-    height="12"
-    rx="3"
-    fill="#161b22"
-    opacity="0"
->
-    <animate
-        attributeName="opacity"
-        from="0"
-        to="1"
-        dur="0.35s"
-        begin="1.35s"
         fill="freeze"
     />
 </rect>
